@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Poodle Puppies Rehoming — a bilingual puppy information and responsible rehoming website.">
+<title>Poodle Puppies Rehoming</title>
+<style>
+:root{--ink:#29251f;--muted:#71695f;--cream:#f7f2e9;--paper:#fffdf9;--gold:#b18a52;--line:#e8dfd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+header{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{max-width:1120px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:15px;letter-spacing:.16em;font-weight:bold}.brand span{display:block;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.22em;margin-top:3px}
+nav{display:flex;align-items:center;gap:22px}nav a{color:var(--ink);text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+button{border:1px solid var(--gold);background:transparent;color:var(--ink);padding:9px 13px;cursor:pointer;font:12px Arial,sans-serif;letter-spacing:.08em}
+.hero{background:var(--cream);padding:78px 22px 70px}.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.03;font-weight:normal;margin:17px 0 22px;letter-spacing:-.035em}
+.hero p{max-width:510px;color:var(--muted);font-size:17px}
+.cta{display:inline-block;margin-top:20px;background:var(--ink);color:white;text-decoration:none;padding:14px 22px;font:11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.hero-art{min-height:390px;background:linear-gradient(145deg,#e9ddca,#c9b18e);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(255,253,249,.42);top:45px;right:45px}
+.paw{font-size:145px;z-index:1;filter:grayscale(1);opacity:.78}.art-note{position:absolute;bottom:20px;left:22px;z-index:2;font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4d4031}
+section{max-width:1120px;margin:auto;padding:72px 22px}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:38px;font-weight:normal;margin:10px 0}.section-head p{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{border:1px solid var(--line);background:white}.photo{height:210px;background:linear-gradient(135deg,#e8dfd2,#d1bea4);display:grid;place-items:center;font-size:66px}.card-body{padding:19px}.card h3{font-size:21px;font-weight:normal;margin:0 0 7px}.card p{font:13px Arial,sans-serif;color:var(--muted);margin:0}
+.notice{background:#f6f1e8;border-left:3px solid var(--gold);padding:18px 20px;color:#5c5348;font:13px Arial,sans-serif;margin-top:25px}
+.about{background:#29251f;color:#fff}.about-inner{max-width:1120px;margin:auto;padding:65px 22px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about h2{font-size:38px;font-weight:normal;margin:10px 0}.about p{color:#d7cec2}.locations{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.loc{border:1px solid #6c6255;padding:18px 14px;text-align:center}.loc strong{display:block;font-size:16px;font-weight:normal}.loc small{font:10px Arial,sans-serif;color:#c9b99f;letter-spacing:.1em;text-transform:uppercase}
+footer{background:var(--cream);padding:28px 22px;text-align:center;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:.04em}
+@media(max-width:760px){nav a{display:none}.hero-inner,.about-inner{grid-template-columns:1fr;gap:30px}.hero{padding-top:48px}.hero-art{min-height:270px}.grid{grid-template-columns:1fr}.photo{height:190px}.locations{grid-template-columns:1fr}.section-head h2,.about h2{font-size:31px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">POODLE PUPPIES REHOMING<span>CARE • TRUST • COMPANIONSHIP</span></div>
+  <nav><a href="#puppies" data-en="Puppies" data-fr="Chiots">Puppies</a><a href="#about" data-en="Our approach" data-fr="Notre approche">Our approach</a><a href="#locations" data-en="Locations" data-fr="Localisations">Locations</a></nav>
+  <button id="lang" type="button" aria-label="Change language">FR</button>
+</div></header>
+<main>
+<section class="hero"><div class="hero-inner">
+  <div><div class="eyebrow" data-en="A thoughtful start to a new friendship" data-fr="Le début attentionné d'une nouvelle amitié">A thoughtful start to a new friendship</div>
+  <h1 data-en="Find your new best friend." data-fr="Rencontrez votre nouveau compagnon.">Find your new best friend.</h1>
+  <p data-en="Discover our puppy information space, learn about different breeds and explore what responsible rehoming means." data-fr="Découvrez notre espace d'information sur les chiots, apprenez à connaître différentes races et découvrez les principes d'un placement responsable.">Discover our puppy information space, learn about different breeds and explore what responsible rehoming means.</p>
+  <a class="cta" href="#puppies" data-en="Explore breeds" data-fr="Découvrir les races">Explore breeds</a></div>
+  <div class="hero-art" role="img" aria-label="Decorative paw illustration"><div class="paw">🐾</div><div class="art-note">A HOME • A HEART • A FRIEND</div></div>
+</div></section>
+<section id="puppies"><div class="section-head"><div class="eyebrow" data-en="Meet the breeds" data-fr="Découvrez les races">Meet the breeds</div><h2 data-en="Every puppy is unique." data-fr="Chaque chiot est unique.">Every puppy is unique.</h2><p data-en="Breed profiles are introductory. Individual puppy details and availability should only be added after they are verified." data-fr="Ces présentations des races sont générales. Les informations et disponibilités de chaque chiot ne doivent être ajoutées qu'après vérification.">Breed profiles are introductory. Individual puppy details and availability should only be added after they are verified.</p></div>
+<div class="grid">
+ <article class="card"><div class="photo">🐩</div><div class="card-body"><h3>Poodle</h3><p data-en="Bright, active and known for a curly coat." data-fr="Vif, actif et connu pour son pelage bouclé.">Bright, active and known for a curly coat.</p></div></article>
+ <article class="card"><div class="photo">🐕</div><div class="card-body"><h3>Chihuahua</h3><p data-en="A small dog with a lively personality." data-fr="Un petit chien au tempérament plein de vivacité.">A small dog with a lively personality.</p></div></article>
+ <article class="card"><div class="photo">🐶</div><div class="card-body"><h3>Dachshund</h3><p data-en="Curious, spirited and distinctive in shape." data-fr="Curieux, énergique et reconnaissable à sa silhouette.">Curious, spirited and distinctive in shape.</p></div></article>
+</div>
+<div class="notice" data-en="Illustrative breed cards only — these are not listings for specific puppies. Add original photos, veterinary records and accurate details before publishing individual profiles." data-fr="Cartes de présentation des races uniquement : elles ne représentent pas des chiots précis. Ajoutez des photos originales, des documents vétérinaires et des informations exactes avant de publier des profils individuels.">Illustrative breed cards only — these are not listings for specific puppies. Add original photos, veterinary records and accurate details before publishing individual profiles.</div>
+</section>
+<div class="about" id="about"><div class="about-inner"><div><div class="eyebrow" data-en="Our approach" data-fr="Notre approche">Our approach</div><h2 data-en="Care comes first." data-fr="Le bien-être avant tout.">Care comes first.</h2><p data-en="A responsible rehoming decision begins with honest information, appropriate veterinary care, and a good match between a dog and its future family." data-fr="Un placement responsable commence par des informations honnêtes, des soins vétérinaires adaptés et une bonne compatibilité entre le chien et sa future famille.">A responsible rehoming decision begins with honest information, appropriate veterinary care, and a good match between a dog and its future family.</p></div>
+<div id="locations"><div class="eyebrow" data-en="Locations to verify" data-fr="Localisations à vérifier">Locations to verify</div><div class="locations"><div class="loc"><strong>Texas</strong><small data-en="Main location" data-fr="Site principal">Main location</small></div><div class="loc"><strong>New York</strong><small data-en="Location details pending" data-fr="Détails à confirmer">Location details pending</small></div><div class="loc"><strong>Oklahoma</strong><small data-en="Location details pending" data-fr="Détails à confirmer">Location details pending</small></div></div><p style="font:12px Arial,sans-serif;margin-top:15px" data-en="Addresses and operating details should be published only after confirmation." data-fr="Les adresses et détails d'activité ne doivent être publiés qu'après confirmation.">Addresses and operating details should be published only after confirmation.</p></div>
+</div></div>
+</main>
+<footer>© POODLE PUPPIES REHOMING · <span data-en="Information website" data-fr="Site d'information">Information website</span></footer>
+<script>
+const button=document.getElementById('lang');let language='en';
+button.addEventListener('click',()=>{language=language==='en'?'fr':'en';document.documentElement.lang=language;document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[language]});button.textContent=language==='en'?'FR':'EN';});
+</script>
+</body></html>
